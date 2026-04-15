@@ -27,8 +27,8 @@ connectDB();
 // ✅ Corrected CORS setup
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://srwebconsultancy.in',
-  'https://www.srwebconsultancy.in' // ✅ added www version
+  'https://dreamy-toffee-d33cd1.netlify.app',
+  'https://dreamy-toffee-d33cd1.netlify.app' // ✅ added www version
 ];
 
 app.use(cors({
